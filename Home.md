@@ -10,4 +10,5 @@ The following are the projects proposed for DWoC'19
 
 Contributors are requested to follow the [contributing guidelines](https://github.com/Rahulvs10/Wander/blob/master/CONTRIBUTING.md) and maintain the [code of conduct](https://github.com/Rahulvs10/Wander/blob/master/CODEOFCONDUCT.md).
 <br>
+<br>
 Let's Wanderrr !
